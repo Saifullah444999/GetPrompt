@@ -1,0 +1,8 @@
+{
+  "name": "GetPrompt",
+  "description": "Instantly transform any image into an ultra-detailed AI image generator prompt.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
